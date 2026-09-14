@@ -1,3 +1,4 @@
+import { describe, test, expect } from 'vitest'
 import { kanji2number } from "./kanji2number"
 
 describe('kanji2number', () => {

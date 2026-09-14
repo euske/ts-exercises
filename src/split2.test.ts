@@ -1,3 +1,4 @@
+import { describe, test, expect } from 'vitest'
 import { split2 } from "./split2"
 
 describe('split2', () => {

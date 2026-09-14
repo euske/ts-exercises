@@ -1,4 +1,5 @@
-import { string2number  } from "./string2number"
+import { describe, test, expect } from 'vitest'
+import { string2number } from "./string2number"
 
 describe('string2number', () => {
 
